@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Synergia logo e isotipo</title>
+<meta name="claude:search" content="Exploración de identidad visual para Synergia, una comunidad deportiva. Muestra variantes de isotipo (una S hecha de dos piezas que se unen), íconos de app y propuestas de logo con la palabra Synergia, sobre fondos claros y oscuros.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,500;0,800;1,500;1,800&family=Manrope:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  /* tokens */
+  --ink:#12141a; --paper:#f4f3f0; --blue:#1f4fe0; --cyan:#14a6e6; --gray:#aeb2ba; --lime:#46e08f;
+  --display:'Montserrat',system-ui,sans-serif; --body:'Manrope',system-ui,sans-serif;
+  /* layout: una columna de secciones, grillas de tarjetas con fondos variados */
+  color-scheme: light;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body)}
+.wrap{max-width:1100px;margin:0 auto;padding:40px 20px 80px}
+h1{font:800 clamp(28px,5vw,44px)/1.05 var(--display);margin:0 0 10px;text-wrap:balance}
+h2{font:800 22px/1.2 var(--display);margin:56px 0 6px}
+p.lead{max-width:62ch;margin:0;color:#4a4f5c;line-height:1.55}
+p.sub{max-width:62ch;margin:0 0 20px;color:#4a4f5c;line-height:1.5;font-size:15px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.grid.wide{grid-template-columns:repeat(auto-fill,minmax(320px,1fr))}
+.card{border-radius:16px;overflow:hidden;background:#fff;border:1px solid #e3e0da;display:flex;flex-direction:column}
+.tile{display:grid;place-items:center;aspect-ratio:1/1;padding:28px}
+.wide .tile{aspect-ratio:16/10;padding:24px}
+.cap{padding:12px 14px 14px;font-size:14px;line-height:1.4}
+.cap b{display:block;font-family:var(--display);font-size:14px;margin-bottom:2px}
+.cap span{color:#5b606c}
+.bgW{background:#fff}.bgD{background:#12141a}.bgB{background:#1f4fe0}.bgG{background:#e9e7e2}.bgN{background:#0b1b4d}.bgL{background:#46e08f}
+svg.iso{width:100%;max-width:150px;height:auto;display:block}
+.app{display:flex;gap:16px;flex-wrap:wrap;align-items:flex-end}
+.app svg{width:96px;height:96px;display:block}
+.app .sm{width:64px;height:64px}.app .xs{width:40px;height:40px}
+
+/* logotipos */
+.lock{display:flex;align-items:center;gap:.28em;font:800 44px/1 var(--display);letter-spacing:.02em;font-style:italic;text-transform:uppercase;white-space:nowrap}
+.lock.stack{flex-direction:column;gap:14px;font-size:40px}
+.lock .tag{font:600 11px/1 var(--body);letter-spacing:.32em;font-style:normal;opacity:.75}
+.lock svg.mark{height:1.02em;width:1.02em;display:block;flex:none}
+.lock svg.mark.big{height:90px;width:90px}
+.word{display:inline-flex;align-items:baseline}
+.word svg.Y{height:.7em;width:.74em;display:inline-block;margin:0 .01em;overflow:visible}
+.light{color:#fff}
+.note{margin-top:48px;padding:18px 20px;border-radius:14px;background:#fff;border:1px solid #e3e0da;max-width:70ch;line-height:1.55;font-size:15px}
+</style>
+</head>
+<body>
+
+<!-- piezas reutilizables -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <!-- S de dos piezas (inspirada en tu referencia): cada pieza es la otra girada 180° -->
+    <symbol id="s1" viewBox="20 20 160 160">
+      <g transform="translate(24 0) skewX(-14)">
+        <path d="M156 46 H66 L134 100" fill="none" stroke="var(--a,#1f4fe0)" stroke-width="30" stroke-linejoin="miter" stroke-miterlimit="6"/>
+        <path d="M44 154 H134 L66 100" fill="none" stroke="var(--b,#14a6e6)" stroke-width="30" stroke-linejoin="miter" stroke-miterlimit="6"/>
+      </g>
+    </symbol>
+    <!-- S con piezas en cinta que se encastran -->
+    <symbol id="s2" viewBox="0 0 200 200">
+      <g transform="translate(22 0) skewX(-14)">
+        <polygon points="158,38 58,38 58,70 106,70 140,104 160,104 160,86 126,52 158,52" fill="var(--a,#1f4fe0)" opacity="0"/>
+        <path d="M160 42 H70 Q44 42 44 68 Q44 90 70 90 H112" fill="none" stroke="var(--a,#1f4fe0)" stroke-width="28" stroke-linecap="butt"/>
+        <path d="M40 158 H130 Q156 158 156 132 Q156 110 130 110 H88" fill="none" stroke="var(--b,#14a6e6)" stroke-width="28" stroke-linecap="butt"/>
+      </g>
+    </symbol>
+    <!-- S de dos círculos tangentes -->
+    <symbol id="s3" viewBox="36 18 128 164">
+      <path d="M128 52 A33 33 0 1 0 100 100" fill="none" stroke="var(--a,#1f4fe0)" stroke-width="26" stroke-linecap="round"/>
+      <path d="M100 100 A33 33 0 1 1 72 148" fill="none" stroke="var(--b,#14a6e6)" stroke-width="26" stroke-linecap="round"/>
+    </symbol>
+    <!-- S cinta continua -->
+    <symbol id="s4" viewBox="0 0 200 200">
+      <defs><linearGradient id="g4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="var(--a,#1f4fe0)"/><stop offset="1" stop-color="var(--b,#14a6e6)"/></linearGradient></defs>
+      <path d="M152 58 C132 24 48 28 48 72 C48 112 152 90 152 134 C152 176 68 176 46 142" fill="none" stroke="url(#g4)" stroke-width="28" stroke-linecap="round"/>
+    </symbol>
+    <!-- dos flechas que convergen -->
+    <symbol id="s5" viewBox="0 0 200 200">
+      <g transform="translate(20 0) skewX(-14)">
+        <path d="M44 56 H122 L160 100 H92" fill="none" stroke="var(--a,#1f4fe0)" stroke-width="26" stroke-linejoin="miter"/>
+        <path d="M156 144 H78 L40 100 H108" fill="none" stroke="var(--b,#14a6e6)" stroke-width="26" stroke-linejoin="miter"/>
+      </g>
+    </symbol>
+    <!-- Y: dos fuerzas que se unen -->
+    <symbol id="y1" viewBox="40 20 160 160">
+      <g transform="translate(26 0) skewX(-12)">
+        <path d="M44 34 L100 100" fill="none" stroke="var(--a,#1f4fe0)" stroke-width="30"/>
+        <path d="M156 34 L100 100" fill="none" stroke="var(--b,#14a6e6)" stroke-width="30"/>
+        <path d="M100 100 V170" fill="none" stroke="var(--a,#1f4fe0)" stroke-width="30"/>
+      </g>
+    </symbol>
+    <!-- intersección (Venn) -->
+    <symbol id="v1" viewBox="0 0 200 200">
+      <circle cx="76" cy="100" r="50" fill="var(--a,#1f4fe0)"/>
+      <circle cx="124" cy="100" r="50" fill="var(--b,#14a6e6)" style="mix-blend-mode:multiply"/>
+    </symbol>
+  </defs>
+</svg>
+
+<div class="wrap">
+  <h1>Synergia: isotipo y logo</h1>
+  <p class="lead">Primera ronda de exploración. Partí de tu S hecha con dos piezas que se encastran (dos fuerzas que se unen) y la llevé a varias formas. Abajo están los isotipos, cómo quedarían como ícono de la app y distintos logos con la palabra completa.</p>
+
+  <h2>Isotipos</h2>
+  <p class="sub">Cada uno cuenta lo mismo de otra forma: dos partes distintas que juntas forman una sola cosa.</p>
+  <div class="grid">
+    <div class="card"><div class="tile bgW"><svg class="iso" style="--a:#1f4fe0;--b:#14a6e6"><use href="#s1"/></svg></div><div class="cap"><b>1 · Dos piezas</b><span>La más cercana a tu referencia. Ángulos duros, mucha energía.</span></div></div>
+    <div class="card"><div class="tile bgD"><svg class="iso" style="--a:#aeb2ba;--b:#14a6e6"><use href="#s1"/></svg></div><div class="cap"><b>2 · Dos piezas, gris y celeste</b><span>Versión sobre fondo oscuro, más sobria.</span></div></div>
+    <div class="card"><div class="tile bgG"><svg class="iso" style="--a:#12141a;--b:#1f4fe0"><use href="#s5"/></svg></div><div class="cap"><b>3 · Dos flechas</b><span>Cada pieza apunta hacia la otra, como dos fuerzas que avanzan juntas.</span></div></div>
+    <div class="card"><div class="tile bgW"><svg class="iso" style="--a:#1f4fe0;--b:#14a6e6"><use href="#s2"/></svg></div><div class="cap"><b>4 · Cinta con esquinas suaves</b><span>Más amable y deportiva, menos agresiva.</span></div></div>
+    <div class="card"><div class="tile bgN"><svg class="iso" style="--a:#46e08f;--b:#14a6e6"><use href="#s3"/></svg></div><div class="cap"><b>5 · Dos círculos</b><span>Dos aros que se tocan en el centro y dibujan la S. Se lee como comunidad.</span></div></div>
+    <div class="card"><div class="tile bgW"><svg class="iso" style="--a:#1f4fe0;--b:#46e08f"><use href="#s4"/></svg></div><div class="cap"><b>6 · Una sola cinta</b><span>Un trazo continuo con degradé: el movimiento de una salida.</span></div></div>
+    <div class="card"><div class="tile bgG"><svg class="iso" style="--a:#1f4fe0;--b:#14a6e6"><use href="#y1"/></svg></div><div class="cap"><b>7 · La Y que une</b><span>Dos brazos que se juntan en un solo tronco. Es la Y de Synergia.</span></div></div>
+    <div class="card"><div class="tile bgW"><svg class="iso" style="--a:#14a6e6;--b:#46e08f"><use href="#v1"/></svg></div><div class="cap"><b>8 · Intersección</b><span>Dos círculos que se solapan. Lo más literal de la sinergia, pero sin S.</span></div></div>
+  </div>
+
+  <h2>Ícono de la app</h2>
+  <p class="sub">Cómo se vería el isotipo 1 como ícono para los puntos y canjes, en colores distintos y en tamaño chico.</p>
+  <div class="app">
+    <svg viewBox="0 0 100 100"><rect width="100" height="100" rx="22" fill="#fff" stroke="#e3e0da"/><svg x="14" y="14" width="72" height="72" viewBox="20 20 160 160" style="--a:#1f4fe0;--b:#14a6e6"><use href="#s1"/></svg></svg>
+    <svg viewBox="0 0 100 100"><rect width="100" height="100" rx="22" fill="#12141a"/><svg x="14" y="14" width="72" height="72" viewBox="20 20 160 160" style="--a:#aeb2ba;--b:#14a6e6"><use href="#s1"/></svg></svg>
+    <svg viewBox="0 0 100 100"><rect width="100" height="100" rx="22" fill="#1f4fe0"/><svg x="14" y="14" width="72" height="72" viewBox="20 20 160 160" style="--a:#fff;--b:#46e08f"><use href="#s1"/></svg></svg>
+    <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="50" fill="#12141a"/><svg x="18" y="18" width="64" height="64" viewBox="20 20 160 160" style="--a:#fff;--b:#14a6e6"><use href="#s1"/></svg></svg>
+    <svg class="sm" viewBox="0 0 100 100"><rect width="100" height="100" rx="22" fill="#1f4fe0"/><svg x="14" y="14" width="72" height="72" viewBox="20 20 160 160" style="--a:#fff;--b:#46e08f"><use href="#s1"/></svg></svg>
+    <svg class="xs" viewBox="0 0 100 100"><rect width="100" height="100" rx="22" fill="#1f4fe0"/><svg x="14" y="14" width="72" height="72" viewBox="20 20 160 160" style="--a:#fff;--b:#46e08f"><use href="#s1"/></svg></svg>
+  </div>
+
+  <h2>Logos con la palabra</h2>
+  <p class="sub">Acá juego con el nombre. Las opciones A y B usan tu idea de que el isotipo sea la S de la palabra. La C convierte la Y en el símbolo de la unión.</p>
+  <div class="grid wide">
+    <div class="card"><div class="tile bgW"><div class="lock"><svg class="mark" style="--a:#1f4fe0;--b:#14a6e6"><use href="#s1"/></svg><span class="word" style="margin-left:-.12em">YNERGIA</span></div></div><div class="cap"><b>A · La S es el isotipo</b><span>El isotipo ocupa el lugar de la S y la palabra se completa a su lado.</span></div></div>
+
+    <div class="card"><div class="tile bgD"><div class="lock light"><svg class="mark" style="--a:#fff;--b:#14a6e6"><use href="#s1"/></svg><span class="word" style="margin-left:-.12em">YNERGIA</span></div></div><div class="cap"><b>A · En negativo</b><span>La misma idea sobre fondo oscuro.</span></div></div>
+
+    <div class="card"><div class="tile bgW"><div class="lock"><span class="word">S<svg class="Y" viewBox="0 0 200 200" style="--a:#1f4fe0;--b:#14a6e6"><use href="#y1"/></svg>NERGIA</span></div></div><div class="cap"><b>C · La Y de dos fuerzas</b><span>Letras normales, pero la Y está hecha con dos brazos de colores que se unen.</span></div></div>
+
+    <div class="card"><div class="tile bgB"><div class="lock light"><span class="word">S<svg class="Y" viewBox="0 0 200 200" style="--a:#fff;--b:#46e08f"><use href="#y1"/></svg>NERGIA</span></div></div><div class="cap"><b>C · Sobre azul</b><span>Blanco y verde lima para destacar la Y.</span></div></div>
+
+    <div class="card"><div class="tile bgW"><div class="lock stack"><svg class="mark big" style="--a:#1f4fe0;--b:#14a6e6"><use href="#s1"/></svg><span class="word">SYNERGIA</span><span class="tag">COMUNIDAD DEPORTIVA</span></div></div><div class="cap"><b>D · Vertical</b><span>Isotipo arriba y nombre abajo. Sirve para remeras, banners y redes.</span></div></div>
+
+    <div class="card"><div class="tile bgN"><div class="lock light" style="font-size:38px"><svg class="mark" style="--a:#46e08f;--b:#14a6e6;width:.8em"><use href="#s3"/></svg><span class="word">SYNERGIA</span></div></div><div class="cap"><b>E · Dos círculos + nombre</b><span>Versión más amigable para la comunidad.</span></div></div>
+
+    <div class="card"><div class="tile bgG"><div class="lock"><span class="word">S<span style="color:#14a6e6">Y</span>NERGIA</span></div></div><div class="cap"><b>F · Solo tipografía</b><span>Sin símbolo: la Y en celeste marca la unión. Opción simple.</span></div></div>
+  </div>
+
+  <div class="note"><b>Cómo seguir.</b> Decime qué números o letras te gustan, qué cambiarías (grosor, ángulos, colores, nombre en minúscula o mayúscula) y combino los mejores en una segunda ronda. Cuando elijas el definitivo lo dejo en SVG limpio, con las letras convertidas a curvas, y en versiones color, blanco y negro e ícono de app.</div>
+</div>
+</body>
+</html>
